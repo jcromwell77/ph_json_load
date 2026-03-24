@@ -1,0 +1,23 @@
+# Visual Studio build artifacts
+bin/
+obj/
+.vs/
+
+# SSIS deployment files
+*.ispac
+
+# User-specific settings
+*.user
+*.suo
+*.dtproj.user
+
+# SQL Server connection strings if any config files exist
+*.config
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp flat files produced at rutime
+temp_flat/
